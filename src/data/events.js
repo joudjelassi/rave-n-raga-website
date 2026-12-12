@@ -1,16 +1,25 @@
 export const upcomingEvents = [
   {
-    title: 'Rhythm Room: Vol. 8.0 — A Maldor Halloween',
-    date: 'October 31st, 9:30PM–Late',
+    title: 'Rhythm Room: Vol. 9.0 — Supernova',
+    date: 'December 19th, 9:30PM–Late',
     location: 'Sixteen15 Venues, 1615 Pandosy St',
-    description: 'A 19+ Halloween house & techno rave with sets from Jorb.co, Mario DV, and Spānda.',
-    image: '/posters/rhythmroom8.jpg',
-    altImage: '/posters/rhythmroom8-alternate.jpg',
-    ticketLink: 'https://checkout.square.site/merchant/MLPYMWYEVZT86/checkout/J6QEZMYWE6ZATOCP5OWXJPY2',
+    description: 'A 19+ house & techno rave with sets from Nilk, Vanderkam, and He+She.',
+    image: '/posters/rhythmroom9.jpg',
+    altImage: '/posters/rhythmroom9-alternate.jpg',
+    ticketLink: 'https://checkout.square.site/merchant/MLPYMWYEVZT86/checkout/4OCHEML2JBVL6CITH3LIFZF3',
   },
 ];
 
 export const pastEvents = [
+  {
+    title: 'Rhythm Room: Vol. 8.0 — A Maldor Halloween',
+    date: 'October 31st, 2026',
+    location: 'Sixteen15 Venues',
+    description: 'A 19+ Halloween house & techno rave with sets from Jorb.co, Mario DV, and Spānda.',
+    image: '/posters/rhythmroom8.jpg',
+    altImage: '/posters/rhythmroom8-alternate.jpg',
+    isPast: true,
+  },
   {
     title: 'Rave N Raga: 1 Year Anniversary',
     date: 'September 25th, 2026',
