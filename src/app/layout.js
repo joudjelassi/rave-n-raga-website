@@ -1,14 +1,9 @@
-import { Fraunces, Manrope } from "next/font/google";
+import { Montserrat } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
-const fraunces = Fraunces({
-  variable: "--font-display",
-  subsets: ["latin"],
-});
-
-const manrope = Manrope({
+const montserrat = Montserrat({
   variable: "--font-sans",
   subsets: ["latin"],
 });
@@ -34,7 +29,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body
-        className={`${fraunces.variable} ${manrope.variable} antialiased`}
+        className={`${montserrat.variable} antialiased`}
       >
         <Navbar />
         <main className="pt-20 relative bg-gradient-to-b from-[#050518] to-[#01010d] text-white overflow-x-hidden min-h-screen">
